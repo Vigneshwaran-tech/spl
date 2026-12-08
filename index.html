@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wiki Play — Vigneshwaran G K</title>
+<meta name="claude:search" content="A scrapbook-style personal website for a Tamil YouTube creator who makes honest videos about life lessons, journaling and career, and who is also a software engineer. Visitors browse his videos by topic, open them on YouTube, read his story and software projects, and find his contact links. It looks like a journal: dark grid paper, cream pages, taped photos, a cut-out portrait sticker, handwritten notes and folder tabs in charcoal, cream and orange-red. Also called a creator portfolio, media kit or link-in-bio page.">
+<meta name="description" content="Wiki Play — a little corner of the internet by Vigneshwaran G K. Honest Tamil videos on life, journaling and career, plus the software he builds.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Caveat:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: honest, warm, a diary read out loud — he journals on camera, so the site is his journal.
+   IDEA: an open scrapbook: grid-paper cover, cream pages, taped photos, label tags, handwritten margins, folder tabs.
+   PICTURE: his cut-out portrait as a sticker with a thick orange-red outline, notes and stats stuck around it.
+   COLOUR+TYPE: charcoal grid, cream paper, one orange-red. Unbounded for titles, Caveat for handwriting, DM Sans to read.
+   LAYOUT: cover, ticker, about page, most-watched spotlight, tabbed video wall, code notebook, postcard contact. */
+:root{color-scheme:light;--ch:#17171a;--ch2:#232327;--pa:#efe9dc;--pa2:#e4dccb;--ink:#17171a;--mut:#5d584e;--or:#f0431f;--wh:#fffdf7;--sh:0 10px 30px -10px rgba(0,0,0,.45)}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--pa);color:var(--ink);font:16.5px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Unbounded",system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.03em;margin:0;text-wrap:balance}
+h2{font-size:clamp(30px,5vw,56px)}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto}
+.band{padding:clamp(56px,8vw,104px) max(5vw,16px);position:relative}
+.dark{background-color:var(--ch);background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:36px 36px;color:var(--pa)}
+.paper{background-color:var(--pa);background-image:linear-gradient(rgba(23,23,26,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(23,23,26,.05) 1px,transparent 1px);background-size:36px 36px}
+.hand{font-family:"Caveat",cursive;font-weight:700;font-size:26px;line-height:1.1}
+.lbl{display:inline-block;padding:5px 12px;background:var(--wh);color:var(--ink);border:1.5px solid var(--ink);font-weight:700;font-size:13.5px;letter-spacing:.02em;transform:rotate(-2deg);box-shadow:3px 3px 0 rgba(0,0,0,.25)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;font:700 15.5px "DM Sans",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .18s ease-out,background .18s,color .18s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.bo{background:var(--or);color:#fff}.bo:hover{background:var(--wh);color:var(--ink)}
+.bl{border-color:currentColor}.bl:hover{background:var(--pa);color:var(--ink);border-color:var(--pa)}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+:root{--p:.5;--e:1;--h:0;--sy:0;--sp:0}
+.bar{position:fixed;inset:0 0 auto 0;height:5px;background:var(--or);transform-origin:0 50%;transform:scaleX(var(--sp));z-index:50;pointer-events:none}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .6s ease-out,transform .6s ease-out}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="bar" aria-hidden="true"></div>
+
+<style>
+.cover{padding-top:20px;padding-bottom:0;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{display:inline-flex;align-items:center;gap:10px;font:800 17px "Unbounded",sans-serif;text-decoration:none}
+.logo i{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;background:var(--or);color:#fff;font-style:normal;font-size:13px}
+.top ul{display:flex;gap:2px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.top ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px;opacity:.75;transition:opacity .18s,background .18s}
+.top ul a:hover{opacity:1;background:var(--ch2)}
+.cv{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:24px;align-items:end;margin-top:clamp(24px,5vw,56px)}
+.cv .txt{padding-bottom:clamp(40px,7vw,96px)}
+.cover h1{font-size:clamp(54px,10.5vw,148px);color:var(--or);line-height:.92;margin:14px 0 6px}
+.cover .hand{font-size:clamp(26px,3.4vw,42px);transform:rotate(-2deg);display:inline-block;margin:0 0 20px}
+.cover p.lead{max-width:32em;font-size:clamp(17px,1.5vw,19px);opacity:.82;margin:0 0 28px}
+.cover p.lead strong{color:#fff;opacity:1}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.me{position:relative;align-self:end}
+.me img{display:block;width:100%;height:auto;filter:drop-shadow(0 20px 30px rgba(0,0,0,.5))}
+.st{position:absolute;background:var(--pa);color:var(--ink);padding:10px 16px;border-radius:14px;box-shadow:var(--sh);text-align:center;line-height:1.15}
+.st b{display:block;font:800 clamp(20px,2.4vw,28px) "Unbounded",sans-serif;letter-spacing:-.03em}
+.st span{font-size:13.5px;font-weight:500;color:var(--mut)}
+.st.s1{left:-4%;top:14%;transform:rotate(-7deg)}
+.st.s2{right:0;top:2%;transform:rotate(6deg);background:var(--or);color:#fff}.st.s2 span{color:#fff;opacity:.9}
+.st.s3{right:-2%;bottom:20%;transform:rotate(-5deg)}
+@keyframes pop{from{opacity:0;scale:.3}60%{opacity:1;scale:1.12}to{scale:1}}
+@keyframes rise{from{opacity:0;translate:0 44px}to{translate:0 0}}
+@keyframes flt{to{translate:0 -8px}}
+.cover .lbl:first-child,.cover h1,.cover .txt .hand,.cover .lead,.cover .cta{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.cover h1{animation-delay:.08s}.cover .txt .hand{animation-delay:.18s}.cover .lead{animation-delay:.26s}.cover .cta{animation-delay:.34s}
+.me img{animation:rise .9s cubic-bezier(.2,.8,.2,1) .15s both}
+.st{animation:pop .55s cubic-bezier(.3,1.4,.5,1) both,flt 3.2s ease-in-out 1.4s infinite alternate}
+.st.s1{animation-delay:.7s,1.4s}.st.s2{animation-delay:.85s,1.9s}.st.s3{animation-delay:1s,2.3s}
+.me .rec{animation:pop .55s cubic-bezier(.3,1.4,.5,1) 1.15s both}
+.cover h1{transform:translateX(calc(var(--h)*-9vw))}
+.cover .txt .hand{rotate:calc(var(--h)*-7deg)}
+.me{transform:translateY(calc(var(--h)*70px)) scale(calc(1 - var(--h)*.1));transform-origin:50% 100%}
+.cover .lead,.cover .cta{opacity:calc(1 - var(--h)*1.3)}
+.rec{position:absolute;left:2%;bottom:30%;transform:rotate(4deg)}
+.rec i{display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--or);margin-right:6px;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.2}}
+@media(max-width:860px){.cv{grid-template-columns:1fr}.cv .txt{padding-bottom:8px}.me{max-width:420px;margin:0 auto}.top{justify-content:center}}
+</style>
+<header class="band dark cover" id="top">
+  <div class="wrap">
+    <nav class="top" aria-label="Main">
+      <a class="logo" href="#top"><i aria-hidden="true">▶</i>Wiki Play</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#code">Code</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="cv">
+      <div class="txt">
+        <span class="lbl">Tamil creator · Coimbatore · est. 2020</span>
+        <h1>Wiki<br>Play</h1>
+        <span class="hand">my little corner of the internet :)</span>
+        <p class="lead">I’m <strong>Vigneshwaran</strong>. I talk to a camera about the stuff most people keep in their diary — failing interviews, moving on, friendships, finding my spark again. Then I go back to <strong>writing code</strong>.</p>
+        <div class="cta">
+          <a class="btn bo" href="https://www.youtube.com/@Wiki_Playz?sub_confirmation=1" target="_blank" rel="noopener">▶ Subscribe on YouTube</a>
+          <a class="btn bl" href="#videos">Watch the videos ↓</a>
+        </div>
+      </div>
+      <div class="me">
+        <img src="me-cut.webp" alt="Cut-out photo of Vigneshwaran smiling, in a white shirt with a college lanyard" width="728" height="900">
+        <div class="st s1"><b data-n="609">609</b><span>subscribers</span></div>
+        <div class="st s2"><b data-n="68">68</b><span>videos</span></div>
+        <div class="st s3"><b data-n="92" data-s="K+">92K+</b><span>total views</span></div>
+        <span class="lbl rec"><i></i>REC · still filming</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<style>
+.tick{background:var(--or);color:#fff;overflow:hidden;white-space:nowrap;padding:14px 0;font:800 clamp(16px,2vw,22px) "Unbounded",sans-serif;border-block:3px solid var(--ink)}
+.tick{rotate:calc((var(--h) - .5)*-1.2deg);scale:1.08 1}
+.tick div{translate:calc(var(--sy)*-.35px) 0;display:inline-block;animation:mq 28s linear infinite}
+.tick span{margin:0 18px}.tick span::after{content:"✶";margin-left:36px;color:var(--ink)}
+@keyframes mq{to{transform:translateX(-50%)}}
+</style>
+<div class="tick" aria-hidden="true"><div id="tick"></div></div>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,80px);align-items:start}
+.pol:hover{transform:rotate(1deg) scale(1.02)}
+.pol{transition:transform .35s cubic-bezier(.3,1.4,.5,1);position:relative;background:var(--wh);padding:14px 14px 56px;box-shadow:var(--sh);transform:rotate(-3deg);max-width:min(380px,86%);margin:0 auto}
+.pol img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 20%}
+.pol .hand{position:absolute;left:0;right:0;bottom:12px;text-align:center}
+.pol::before,.tape{content:"";position:absolute;top:-14px;left:50%;width:120px;height:30px;margin-left:-60px;background:rgba(240,67,31,.75);transform:rotate(-4deg)}
+.polw{translate:0 calc((.5 - var(--p))*70px);rotate:calc((var(--p) - .5)*9deg)}
+.sq{display:block;width:min(100%,420px);height:22px;margin-top:-4px;overflow:visible}
+.sq path{fill:none;stroke:var(--or);stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--e))}
+.note{margin:28px 0 0 12%;transform:rotate(2deg);color:var(--or)}
+.ab h2 em{font-style:normal;color:var(--or)}
+.ab p{max-width:36em;color:var(--mut);font-size:17.5px}
+.ab p strong{color:var(--ink)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:36px}
+.cols h3{font-size:15px;letter-spacing:0;margin-bottom:12px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:54px minmax(0,1fr);gap:12px;padding:7px 0;font-size:15.5px}
+.tl b{color:var(--or);font-family:"Unbounded",sans-serif;font-size:14px;padding-top:2px}
+.tl span{color:var(--mut)}.tl strong{display:block;color:var(--ink)}
+@media(max-width:860px){.ab{grid-template-columns:1fr}.cols{grid-template-columns:1fr}}
+</style>
+<section class="band paper" id="about">
+  <div class="wrap ab">
+    <div class="rv" data-p>
+      <div class="polw"><div class="pol"><img src="me.jpg" alt="Vigneshwaran laughing in class" width="660" height="880" loading="lazy"><span class="hand">mid-laugh, as usual</span></div></div>
+      <div class="hand note">← the guy behind the camera</div>
+    </div>
+    <div class="rv">
+      <span class="lbl">Page 01 · about me</span>
+      <h2 style="margin:16px 0 8px" data-p>Vanakkam! I’m <em>Vigneshwaran</em>.<svg class="sq" viewBox="0 0 420 22" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M4 14c40-12 60 10 100 0s60-12 100-2 60 10 100 0 70-10 112 2"/></svg></h2>
+      <p>I started this channel in 2020 with a phone and a gaming setup. These days it’s closer to a <strong>video diary</strong>: I read my old lockdown journal on camera, talk through the interview I failed, and share the small things that got my spark back.</p>
+      <p>I keep it honest and I keep it in <strong>Tamil</strong>. If one video makes someone feel a little less alone, that’s the job done.</p>
+      <div class="cols">
+        <div>
+          <h3>The channel so far</h3>
+          <ul class="tl">
+            <li><b>2020</b><span><strong>Hit record</strong>Gaming and mobile-streaming videos; first 100 subscribers.</span></li>
+            <li><b>2025</b><span><strong>The Start of Something Big</strong>Came back with journaling and life-lesson videos.</span></li>
+            <li><b>2026</b><span><strong>Graduated, still filming</strong>Freelancing challenge, diary reads — 68 videos and 92K+ views in.</span></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Off camera</h3>
+          <ul class="tl">
+            <li><b>B.E.</b><span><strong>Mechatronics Engineering</strong>Kumaraguru College of Technology, 2022 – 2026.</span></li>
+            <li><b>Dev</b><span><strong>Software engineer</strong>Full-stack web, desktop apps and computer vision.</span></li>
+            <li><b>Pen</b><span><strong>Daily journaler</strong>The habit most of my videos start from.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.spot{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,64px);align-items:center}
+.screen{position:relative;display:flex;flex-direction:column;justify-content:center;aspect-ratio:16/9;padding:clamp(20px,4vw,48px);background:var(--or);color:#fff;border-radius:20px;text-decoration:none;box-shadow:var(--sh);transform:rotate(-1.5deg);transition:transform .2s ease-out;border:3px solid var(--pa)}
+.screen{scale:calc(.82 + var(--e)*.18);rotate:calc((1 - var(--e))*-7deg)}
+.spot .big{translate:calc((1 - var(--e))*90px) 0}
+.screen:hover{transform:rotate(0) scale(1.01)}
+@keyframes ring{from{box-shadow:0 0 0 0 rgba(23,23,26,.55)}to{box-shadow:0 0 0 22px rgba(23,23,26,0)}}
+.screen .play{animation:ring 1.8s ease-out infinite}
+.screen h3{font-size:clamp(24px,4.4vw,52px);line-height:1}
+.screen .hand{margin-top:10px;font-size:clamp(20px,2.4vw,30px)}
+.play{position:absolute;right:20px;bottom:20px;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--ch);color:#fff;font-size:22px;padding-left:4px}
+.dur{position:absolute;left:20px;bottom:20px;padding:3px 9px;border-radius:6px;background:rgba(0,0,0,.7);color:#fff;font-weight:700;font-size:13.5px}
+.big{font:800 clamp(64px,10vw,128px)/.9 "Unbounded",sans-serif;color:var(--or);letter-spacing:-.04em}
+.spot p{opacity:.82;max-width:28em;font-size:17.5px}
+@media(max-width:860px){.spot{grid-template-columns:1fr}}
+</style>
+<section class="band dark" id="spotlight">
+  <div class="wrap spot" data-p>
+    <a class="screen rv" href="https://www.youtube.com/watch?v=e5s1Ea2IEj8" target="_blank" rel="noopener" aria-label="Watch: This Is Why I Failed Zoho (Painful Lesson) on YouTube">
+      <h3>This Is Why I Failed Zoho</h3><span class="hand">(painful lesson 💔)</span>
+      <span class="dur">11:24</span><span class="play" aria-hidden="true">▶</span>
+    </a>
+    <div class="rv">
+      <span class="lbl">Most watched</span>
+      <div class="big" style="margin-top:16px" data-n="18" data-s="K">18K</div>
+      <div class="hand" style="font-size:30px">views — and counting</div>
+      <p>I didn’t get the job. So I sat down and told the internet exactly why. It turned into the video that found the most people — proof that the honest ones travel furthest.</p>
+      <a class="btn bo" href="https://www.youtube.com/watch?v=e5s1Ea2IEj8" target="_blank" rel="noopener">▶ Watch it</a>
+    </div>
+  </div>
+</section>
+
+<style>
+#videos{padding-bottom:0}
+.vh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.vh p{margin:0;color:var(--mut);max-width:26em}
+.spin{position:absolute;right:max(5vw,16px);top:-62px;width:124px;height:124px;rotate:calc(var(--sy)*.22deg);z-index:2}
+.spin circle{fill:var(--or)}.spin text{font:800 13.5px "Unbounded",sans-serif;fill:#fff;letter-spacing:.06em}.spin .tri{fill:#fff}
+@media(max-width:600px){.spin{width:92px;height:92px;top:-46px}}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;padding:0 8px}
+.tabs button{min-height:48px;padding:0 20px;border:2px solid var(--ink);border-bottom:0;border-radius:16px 16px 0 0;background:var(--pa2);color:var(--ink);font:700 15px "DM Sans",sans-serif;cursor:pointer;transition:background .18s,color .18s,transform .18s}
+.tabs button:hover{transform:translateY(-3px)}
+.tabs button[aria-selected=true]{background:var(--ch);color:var(--pa)}
+.tabs small{opacity:.6;margin-left:4px}
+.wall{margin:0 calc(-1*max(5vw,16px));padding:clamp(28px,4vw,48px) max(5vw,16px) clamp(56px,8vw,96px);border-top:3px solid var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px;max-width:1200px;margin:0 auto}
+.vc{display:block;text-decoration:none;background:var(--wh);color:var(--ink);padding:10px 10px 14px;box-shadow:var(--sh);transition:transform .2s ease-out}
+.vc:nth-child(3n+1){transform:rotate(-1.2deg)}.vc:nth-child(3n+2){transform:rotate(.8deg)}.vc:nth-child(3n){transform:rotate(-.5deg)}
+.vc:hover{transform:rotate(0) translateY(-6px)}
+@keyframes deal{from{opacity:0;translate:0 28px;scale:.94}to{translate:0 0;scale:1}}
+.vc{animation:deal .45s cubic-bezier(.2,.8,.2,1) both}
+.th{position:relative;display:flex;align-items:center;aspect-ratio:16/9;padding:16px 18px 30px;overflow:hidden}
+.th b{font:800 clamp(15px,1.55vw,20px)/1.12 "Unbounded",sans-serif;letter-spacing:-.02em;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.t0{background:var(--ch);color:var(--pa)}.t1{background:var(--or);color:#fff}.t2{background:var(--pa2);color:var(--ink)}
+.th .dur{left:10px;bottom:10px}
+.th .pl{position:absolute;right:10px;bottom:8px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--wh);color:var(--ink);font-size:12px;padding-left:2px;transition:transform .2s}
+.vc:hover .pl{transform:scale(1.2)}
+.vm{display:flex;justify-content:space-between;gap:12px;align-items:baseline;padding:10px 4px 0;font-size:14.5px;color:var(--mut)}
+.vm .hand{font-size:21px;color:var(--or);white-space:nowrap}
+.more{display:flex;justify-content:center;margin-top:44px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.th b{font-size:15px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.th b{font-size:18px}}
+</style>
+<section class="band paper" id="videos">
+  <svg class="spin" viewBox="0 0 124 124" aria-hidden="true"><defs><path id="cp" d="M62 62m-44 0a44 44 0 1 1 88 0a44 44 0 1 1-88 0"/></defs><circle cx="62" cy="62" r="62"/><text><textPath href="#cp">WATCH · SUBSCRIBE · WIKI PLAY · </textPath></text><path class="tri" d="M54 48l22 14-22 14z"/></svg>
+  <div class="wrap">
+    <div class="vh rv">
+      <div><span class="lbl">Page 02 · the videos</span><h2 style="margin-top:16px">Pick a folder.</h2></div>
+      <p>My latest uploads, sorted by what they’re about. Tap any card to watch it on YouTube.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Video topics" id="tabs"></div>
+  </div>
+  <div class="wall dark" role="tabpanel" id="wall" aria-live="polite">
+    <div class="grid" id="grid"></div>
+    <div class="more"><a class="btn bl" href="https://www.youtube.com/@Wiki_Playz/videos" target="_blank" rel="noopener">All 68 videos on YouTube ↗</a></div>
+  </div>
+</section>
+
+<style>
+.ch{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:36px}
+.ch p{margin:0;color:var(--mut);max-width:28em}
+.pj{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.pj article{position:relative;background:var(--wh);border:2px solid var(--ink);border-radius:4px 18px 18px 18px;padding:28px 26px 24px;box-shadow:6px 6px 0 var(--ink);transition:transform .2s ease-out,box-shadow .2s}
+.pj article:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--or)}
+.pj article:nth-child(odd){translate:calc((1 - var(--e))*-46px) 0}.pj article:nth-child(even){translate:calc((1 - var(--e))*46px) 0}
+.pj .yr{position:absolute;top:-16px;left:-2px;padding:3px 14px;background:var(--ink);color:var(--pa);font:800 13px "Unbounded",sans-serif;border-radius:8px 8px 0 0}
+.pj h3{font-size:clamp(19px,2vw,23px);letter-spacing:-.02em;margin-bottom:4px}
+.pj .k{font-weight:700;font-size:14px;color:var(--or);margin-bottom:10px}
+.pj p{margin:0;color:var(--mut);font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.chips span{padding:4px 10px;border-radius:999px;border:1.5px solid var(--ink);font-size:13.5px;font-weight:500}
+.sk{margin-top:44px;padding:24px 26px;border:2px dashed var(--ink);border-radius:18px}
+.sk .hand{color:var(--or);margin-bottom:12px;display:block}
+.cl{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.bk{background:var(--ink);color:var(--pa)}.bk:hover{background:var(--or);color:#fff}
+.bi{border-color:var(--ink)}.bi:hover{background:var(--ink);color:var(--pa)}
+@media(max-width:760px){.pj{grid-template-columns:1fr}}
+</style>
+<section class="band paper" id="code">
+  <div class="wrap">
+    <div class="ch rv">
+      <div><span class="lbl">Page 03 · the other notebook</span><h2 style="margin-top:16px">When the camera’s off, I build.</h2></div>
+      <p>Software engineer across full-stack web, desktop apps and computer vision. Four things I’ve shipped:</p>
+    </div>
+    <div class="pj" id="pj"></div>
+    <div class="sk rv"><span class="hand">tools I reach for →</span><div class="chips" id="sk"></div></div>
+    <div class="cl rv">
+      <a class="btn bk" href="https://github.com/Vigneshwaran-tech" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn bi" href="https://linkedin.com/in/vigneshwaran0" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.ghost{overflow:hidden;white-space:nowrap;padding:0 0 12px;line-height:1}
+.ghost div{display:inline-block;font:800 clamp(64px,15vw,200px)/1 "Unbounded",sans-serif;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:2px var(--ink);translate:calc(var(--p)*-45%) 0}
+.card{rotate:calc((1 - var(--e))*10deg);translate:0 calc((1 - var(--e))*50px)}
+#contact{background:var(--or);color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+#contact h2{font-size:clamp(36px,6.4vw,84px)}
+#contact p{font-size:18px;max-width:28em;opacity:.95}
+#contact .hand{font-size:32px;display:inline-block;transform:rotate(-2deg);margin-bottom:8px}
+.mail{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.bw{background:var(--ch);color:#fff}.bw:hover{background:var(--wh);color:var(--ink)}
+#contact .bl:hover{background:var(--wh);color:var(--ink);border-color:var(--wh)}
+#contact :focus-visible{outline-color:#fff}
+.toast{min-height:24px;margin-top:10px;font-weight:700}
+.card:hover{transform:rotate(0)}
+.card{transition:transform .3s ease-out;background:var(--pa);color:var(--ink);padding:26px 26px 14px;transform:rotate(2deg);box-shadow:var(--sh);border-radius:6px}
+.card .hand{color:var(--or);font-size:28px;margin:0}
+.card ul{list-style:none;margin:10px 0 0;padding:0}
+.card a,.card li>div{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:54px;border-top:1.5px dashed rgba(23,23,26,.4);text-decoration:none;font-weight:700;transition:padding .18s ease-out,color .18s}
+.card a:hover{padding-left:8px;color:var(--or)}
+.card span{font-weight:400;color:var(--mut);font-size:14.5px;overflow-wrap:anywhere;text-align:right}
+@media(max-width:860px){.ct{grid-template-columns:1fr}.card{transform:rotate(1deg)}}
+</style>
+<div class="ghost paper" data-p aria-hidden="true"><div>say hi ✶ say hi ✶ say hi ✶ say hi ✶ say hi ✶ say hi</div></div>
+<section class="band" id="contact">
+  <div class="wrap ct" data-p>
+    <div class="rv">
+      <span class="hand">last page —</span>
+      <h2>Say hi. I read everything.</h2>
+      <p>A collab, a video idea, a story you want told — or a software role. My inbox is open.</p>
+      <div class="mail">
+        <a class="btn bw" href="mailto:starlinegk@gmail.com?subject=Hi%20from%20your%20website">Email me</a>
+        <button class="btn bl" id="copyBtn" type="button">Copy email</button>
+      </div>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+    <div class="card rv">
+      <p class="hand">find me here ↓</p>
+      <ul>
+        <li><a href="https://www.youtube.com/@Wiki_Playz" target="_blank" rel="noopener">YouTube ↗<span>@Wiki_Playz</span></a></li>
+        <li><a href="https://www.instagram.com/wiki.playz/" target="_blank" rel="noopener">Instagram ↗<span>@wiki.playz</span></a></li>
+        <li><a href="https://linkedin.com/in/vigneshwaran0" target="_blank" rel="noopener">LinkedIn ↗<span>in/vigneshwaran0</span></a></li>
+        <li><a href="https://github.com/Vigneshwaran-tech" target="_blank" rel="noopener">GitHub ↗<span>Vigneshwaran-tech</span></a></li>
+        <li><div>Email<span>starlinegk@gmail.com</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+footer{padding:24px max(5vw,16px);font-size:14px;opacity:.9}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none;font-weight:700}
+</style>
+<footer class="dark">
+  <div class="wrap"><span>© 2026 Wiki Play · Vigneshwaran G K · Coimbatore · channel numbers as of December 2026</span><a href="#top">Back to top ↑</a></div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const vids=[
+ ["trOZ2shZlSw","getting my spark back (it was the little things)","12:50","175","1 mo ago","life"],
+ ["1kvbWjK5fzM","I Read My 2021 Lockdown Diary After 5 Years... I Was Not Ready for This 😭","6:36","394","1 mo ago","journal"],
+ ["QGDQjz33TGw","You’re Making Moving On Harder","7:17","198","2 mo ago","life"],
+ ["xrYrFSzAhks","This was NOT part of the plan…","5:42","405","3 mo ago","life"],
+ ["4DxbQ80Iyt8","This is the happiest ₹** I’ve spent ✨","3:04","98","3 mo ago","life"],
+ ["f4LdAqS5JQE","This is why we are slave to Love !!","4:07","71","3 mo ago","life"],
+ ["lwWc03S8ZnI","Content Creation Doesn't Feel the Same Anymore","7:12","69","3 mo ago","journal"],
+ ["eQkfp0g5hyo","From ₹0 to ₹9,500 in 24 Days | Freelancing Challenge","1:11","241","4 mo ago","career"],
+ ["XqM2VOQa3Ao","i almost let these friendships go…","5:43","79","5 mo ago","life"],
+ ["dj0OxFvh_RM","What Happens to Your Brain When You Stop Scrolling 🥴","5:18","258","7 mo ago","journal"],
+ ["e5s1Ea2IEj8","This Is Why I Failed Zoho (Painful Lesson💔)","11:24","18K","1 yr ago","career"],
+ ["fK5S6mTgxjc","Why You Need to Start Journaling Today !!","5:16","850","1 yr ago","journal"],
+ ["UC9kdyaTMnY","The Start of Something Big | YouTube Intro","2:16","234","1 yr ago","throwback"],
+ ["TXPZJ0v6CJI","My Gaming setup | mobile streaming setup | Tamil 🤩","9:13","674","5 yr ago","throwback"],
+ ["6YfN8lk0BHI","Our channel's intro 🤩","0:08","132","5 yr ago","throwback"]
+];
+const cats=[["all","Latest"],["life","Life & people"],["journal","Journal & mind"],["career","Career & money"],["throwback","Throwbacks"]];
+const tabs=document.getElementById("tabs"),grid=document.getElementById("grid");
+let cur="all";
+const draw=()=>{
+  const list=vids.filter(v=>cur==="all"||v[5]===cur);
+  grid.innerHTML=list.map((v,i)=>`<a class="vc" style="animation-delay:${i*45}ms" href="https://www.youtube.com/watch?v=${esc(v[0])}" target="_blank" rel="noopener"><div class="th t${i%3}"><b>${esc(v[1])}</b><span class="dur">${esc(v[2])}</span><span class="pl" aria-hidden="true">▶</span></div><div class="vm"><span>${esc(v[4])}</span><span class="hand">${esc(v[3])} views</span></div></a>`).join("");
+  tabs.innerHTML=cats.map(([k,n])=>`<button type="button" role="tab" data-k="${k}" aria-selected="${k===cur}">${esc(n)}<small>${k==="all"?vids.length:vids.filter(v=>v[5]===k).length}</small></button>`).join("");
+};
+tabs.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur=b.dataset.k;draw();tabs.querySelector('[aria-selected=true]')?.focus()});
+draw();
+
+const tk=["Video diaries","Life lessons","Journaling","Honest talk","Freelancing","Tamil","Moving on","Friendships"];
+document.getElementById("tick").innerHTML=[...tk,...tk,...tk,...tk].map(t=>`<span>${esc(t)}</span>`).join("");
+
+const projects=[
+ ["2026","Garage Billing Management System","Client project · delivered","An offline desktop billing app a real garage uses: customer records, spare-parts inventory, invoicing and PDF invoice printing.",["React.js","Electron.js","SQLite"]],
+ ["2026","Suppliq AI","Ignite64 Global AI Hackathon 2026","A supplier-intelligence platform that imports procurement data and turns delivery, defect and risk metrics into dashboards.",["React.js","Vite","Tailwind CSS","Recharts"]],
+ ["2025","Underwater ROV Visual Inspection","Computer vision · team project","Trained a YOLOv8 object-detection model and built OpenCV video pipelines for an underwater vehicle.",["Python","YOLOv8","OpenCV"]],
+ ["2024","Student Performance Prediction","Machine learning","A Linear Regression model that predicts academic performance, served through a Flask web interface.",["Python","Flask","Scikit-learn"]]
+];
+document.getElementById("pj").innerHTML=projects.map(p=>`<article class="rv" data-p><span class="yr">${esc(p[0])}</span><h3>${esc(p[1])}</h3><div class="k">${esc(p[2])}</div><p>${esc(p[3])}</p><div class="chips">${p[4].map(s=>`<span>${esc(s)}</span>`).join("")}</div></article>`).join("");
+const skills=["C++","Python","JavaScript","SQL","React.js","Node.js","Flask","Electron.js","Tailwind CSS","Firebase","SQLite","YOLOv8","OpenCV","Scikit-learn","Git","DSA","OOP"];
+document.getElementById("sk").innerHTML=skills.map(s=>`<span>${esc(s)}</span>`).join("");
+
+const els=[...document.querySelectorAll(".rv")];
+if("IntersectionObserver" in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const sib=[...e.target.parentElement.children].filter(x=>x.classList.contains("rv"));e.target.style.transitionDelay=Math.min(sib.indexOf(e.target),4)*0.07+"s";e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.1});
+  els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add("in"));
+
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+if(!calm&&"IntersectionObserver" in window){
+  const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const el=e.target,n=+el.dataset.n,sfx=el.dataset.s||"",t0=performance.now()+(el.closest(".st")?800:0),D=1100;
+    const step=t=>{const k=Math.max(0,Math.min(1,(t-t0)/D)),v=Math.round(n*(1-Math.pow(1-k,3)));el.textContent=v+sfx;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)}),{threshold:.6});
+  document.querySelectorAll("[data-n]").forEach(el=>cio.observe(el));
+}
+if(!calm){
+  const root=document.documentElement,cover=document.getElementById("top"),tracked=[...document.querySelectorAll("[data-p]")];
+  const cl=v=>Math.max(0,Math.min(1,v));let tick=false;
+  const frame=()=>{tick=false;const y=scrollY,vh=innerHeight,max=Math.max(1,root.scrollHeight-vh);
+    root.style.setProperty("--sy",y.toFixed(0));root.style.setProperty("--sp",cl(y/max).toFixed(4));
+    cover.style.setProperty("--h",cl(y/Math.max(1,cover.offsetHeight)).toFixed(3));
+    for(const el of tracked){const r=el.getBoundingClientRect();if(r.bottom<-200||r.top>vh+200)continue;
+      el.style.setProperty("--p",cl((vh-r.top)/(vh+r.height)).toFixed(3));el.style.setProperty("--e",cl((vh-r.top)/(vh*.7)).toFixed(3))}};
+  const req=()=>{if(!tick){tick=true;requestAnimationFrame(frame)}};
+  addEventListener("scroll",req,{passive:true});addEventListener("resize",req);frame();
+}
+const toast=document.getElementById("toast");
+document.getElementById("copyBtn").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText("starlinegk@gmail.com");toast.textContent="Copied — starlinegk@gmail.com"}
+  catch(e){toast.textContent="Copy blocked here — the address is starlinegk@gmail.com"}
+  setTimeout(()=>{toast.textContent=""},3500);
+});
+}
+</script>
+</body>
+</html>
